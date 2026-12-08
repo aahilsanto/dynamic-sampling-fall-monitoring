@@ -164,19 +164,17 @@ The following figures are included in this repository:
 ```text
 dynamic-sampling-fall-monitoring/
 │
-├── ieee_conference_paper.ipynb
-├── image.png
-├── image-1.png
-├── image-2.png
-├── image-3.png
-├── image-4.png
-├── image-5.png
-├── dataset/
-│   └── README.md
-├── README.md
+├── code/
+│   └── adaptive_fall_detection.py
+├── Outputs/
+│   ├── image.png
+│   ├── image-1.png
+│   ├── image-2.png
+│   ├── image-3.png
+│   ├── image-4.png
+│   └── image-5.png
 ├── LICENSE
-├── requirements.txt
-└── .gitignore
+└── README.md
 ```
 
 The notebook contains the implementation and experimental analysis. The image files are used for the system architecture and result visualizations. The dataset itself is not stored in this repository.
