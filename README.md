@@ -21,6 +21,7 @@ The objective is to examine the trade-off between recording-level fall-classific
 - Evaluate classification performance and sample-count reduction.
 
 ## 3. System Workflow
+
 ![System architecture](Outputs/image.png)
 
 The project follows these main stages:
@@ -56,16 +57,8 @@ The study uses a subset of the SisFall dataset containing recordings from 24 sub
 
 The dataset is **not included** in this repository. Users must obtain it from the dataset provider and follow the applicable dataset terms.
 
-<<<<<<< HEAD
 **Dataset paper:** A. Sucerquia, J. D. López, and J. F. Vargas-Bonilla, “SisFall: A fall and movement dataset,” *Sensors*, vol. 17, no. 1, Art. no. 198, 2017.  
 https://doi.org/10.3390/s17010198
-=======
-- Fall activities
-- Activities of Daily Living (ADL)
-
-
-**Dataset location:** Not included in this public repository. Follow the dataset download instructions before running the notebook.
->>>>>>> 15be8e4b36cb2245e003dffca854f0f25e094e80
 
 ## 5. Technologies Used
 
@@ -76,14 +69,10 @@ https://doi.org/10.3390/s17010198
 | Numerical processing | NumPy |
 | Data handling | Pandas |
 | Visualization | Matplotlib |
-<<<<<<< HEAD
 | Machine learning | Scikit-learn |
 | Statistical testing | SciPy |
 | Dataset | SisFall |
 | Version control | Git and GitHub |
-=======
-| Version Control | Git and GitHub |
->>>>>>> 15be8e4b36cb2245e003dffca854f0f25e094e80
 
 ## 6. Sampling Methods
 
@@ -150,7 +139,6 @@ The study uses **24-fold Leave-One-Subject-Out (LOSO) cross-validation**. In eac
 
 ### 8.3 Sample-Count Reduction
 
-<<<<<<< HEAD
 | Measure | Fixed 10 Hz | Adaptive v2 |
 |---|---:|---:|
 | Overall sample-count reduction | 95.00% | 75.68% |
@@ -158,8 +146,6 @@ The study uses **24-fold Leave-One-Subject-Out (LOSO) cross-validation**. In eac
 Adaptive v2 retains more samples than fixed 10 Hz sampling while achieving higher classification metrics in this experiment. Sample-count reduction is used as an indicator of sampling efficiency; it is **not a direct measurement of energy consumption**.
 
 ### 8.4 Result Figures
-=======
->>>>>>> 15be8e4b36cb2245e003dffca854f0f25e094e80
 
 The following figures are included in this repository:
 
@@ -178,28 +164,25 @@ The following figures are included in this repository:
 ```text
 dynamic-sampling-fall-monitoring/
 │
-├── Code/
-│   ├── adaptive_fall_detection.py
-│   └── ieee_conference_paper.ipynb
-│
-├── Outputs/
-│   ├── image.png
-│   ├── image-1.png
-│   ├── image-2.png
-│   ├── image-3.png
-│   ├── image-4.png
-│   └── image-5.png
-│
+├── ieee_conference_paper.ipynb
+├── image.png
+├── image-1.png
+├── image-2.png
+├── image-3.png
+├── image-4.png
+├── image-5.png
+├── dataset/
+│   └── README.md
+├── README.md
 ├── LICENSE
-└── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
 The notebook contains the implementation and experimental analysis. The image files are used for the system architecture and result visualizations. The dataset itself is not stored in this repository.
 
-
 ## 10. Limitations
 
-<<<<<<< HEAD
 - The evaluation uses a subset of one public dataset, SisFall.
 - Adaptive v2 parameters were initially selected using four subjects (SA01–SA04), who are also included in the final evaluation. This may introduce parameter-selection bias.
 - The classifier performs recording-level classification; continuous real-time fall detection and detection latency are not evaluated.
@@ -232,10 +215,6 @@ The notebook contains the implementation and experimental analysis. The image fi
 - Pravish J
 
 ## 13. References
-=======
-
-## 11. References
->>>>>>> 15be8e4b36cb2245e003dffca854f0f25e094e80
 
 1. A. Sucerquia, J. D. López, and J. F. Vargas-Bonilla, “SisFall: A fall and movement dataset,” *Sensors*, vol. 17, no. 1, Art. no. 198, 2017. https://doi.org/10.3390/s17010198
 2. J. A. Santoyo-Ramón, E. Casilari, and J. M. Cano-García, “A study of the influence of the sensor sampling frequency on the performance of wearable fall detectors,” *Measurement*, vol. 193, Art. no. 110945, 2022. https://doi.org/10.1016/j.measurement.2022.110945
@@ -243,9 +222,3 @@ The notebook contains the implementation and experimental analysis. The image fi
 4. T. Nguyen Gia et al., “Energy efficient wearable sensor node for IoT-based fall detection systems,” *Microprocessors and Microsystems*, vol. 56, pp. 34–46, 2018. https://doi.org/10.1016/j.micpro.2017.10.014
 5. L. Breiman, “Random forests,” *Machine Learning*, vol. 45, no. 1, pp. 5–32, 2001. https://doi.org/10.1023/A:1010933404324
 
-<<<<<<< HEAD
-## 14. License
-
-This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See the `LICENSE` file for the complete license text.
-=======
->>>>>>> 15be8e4b36cb2245e003dffca854f0f25e094e80
